@@ -12,7 +12,17 @@
 <main>
 <h1>Obsidian 三端同步部署手册</h1>
 <p>用 GSync 和 Google Drive 同步 Windows、Android 和 iPhone/iPad 上的 Obsidian 笔记库。</p>
-<h2>从哪个步骤开始</h2><ul><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/sync.md">首次部署与添加设备</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/oauth.md">Google OAuth 正式发布配置</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/acceptance.md">同步验收与移动端缺文件排查</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/retrieval.md">用 Gemini Helper 检索笔记</a></li></ul><p>仓库还提供 Python 3.11+ 校验脚本，用于比较两个本地笔记库副本。 <a href="https://github.com/makelifeasier/obsidian-sync-deploy#readme">查看脚本用法与完整说明</a>。</p>
+<h2>同步、授权与排错文档</h2><ul><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/sync.md">首次部署与添加设备</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/oauth.md">Google OAuth 正式发布配置</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/acceptance.md">同步验收与移动端缺文件排查</a></li><li><a href="https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/retrieval.md">用 Gemini Helper 检索笔记</a></li></ul><p>仓库还提供 Python 3.11+ 校验脚本，用于比较两个本地笔记库副本。 <a href="https://github.com/makelifeasier/obsidian-sync-deploy#readme">查看脚本用法与完整说明</a>。</p>
+<section aria-label="三端同步步骤与排错">
+<h2>首次配置 Obsidian Google Drive 同步</h2>
+<ol>
+<li>备份 Windows 主库，先用独立测试库和 Google Drive 测试目录验证 GSync。</li>
+<li>在 Android 和 iPhone 或 iPad 上各建一个本地 Obsidian 库，分别安装插件并登录。三端指向同一个云端文件夹。</li>
+<li>核对本地和云端已有文件后再启动同步。手机端首次同步时保持 Obsidian 在前台，直到下载完成。</li>
+</ol>
+<h2>手机同步后看不到笔记怎么办？</h2>
+<p>先切回 Obsidian 的文件列表，确认当前库名，并尝试打开一篇已知笔记。若文件确实缺失，逐项核对电脑、Google Drive 和手机上的文件路径、大小与内容。两端备份后再修复异常文件。</p>
+</section>
 </main>
 </body>
 </html>
