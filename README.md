@@ -1,14 +1,14 @@
-# Obsidian 三端部署手册
+# Obsidian 三端同步｜用 Google Drive 同步，把漏传的笔记找出来
 
 [English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/obsidian-sync-deploy/discussions/1) · [mklfesr@outlook.com](mailto:mklfesr@outlook.com)
 
-[项目主页](https://makelifeasier.github.io/obsidian-sync-deploy/)
+**电脑上写好的笔记，手机上少了几篇？** 用 GSync 和 Google Drive 在 Windows、Android、iPhone 或 iPad 之间同步同一份 Obsidian 笔记库。先用一篇测试笔记跑通三端，再同步主库。
 
-用 GSync 和 Google Drive 同步 Windows、Android 与 iPhone/iPad 上的 Obsidian 笔记库。手册也覆盖 Google OAuth 正式发布，以及用 Gemini Helper 在多端查询同一份笔记索引。
+[**从第一篇笔记开始同步**](references/sync.md) · [手机上找不到笔记](references/acceptance.md) · [项目主页](https://makelifeasier.github.io/obsidian-sync-deploy/)
 
-从 [SKILL.md](SKILL.md) 按当前任务选读。全新部署先看[同步与设备](references/sync.md)。如果手机看不到文件，直接看[验收与排错](references/acceptance.md)。
+同步完成后，可以用附带的脚本对照两份本地副本，按路径和 SHA-256 找出缺失、多余或内容不同的文件。[完整手册](SKILL.md)还包括 Google OAuth 正式发布和 Gemini Helper 跨设备检索配置。
 
-仓库附有一个 Python 3.11+ 校验脚本，用于比较两份本地库副本：
+使用 Python 3.11 或更高版本，在仓库根目录运行以下命令。
 
 ```bash
 python scripts/compare_vaults.py source-vault target-vault
