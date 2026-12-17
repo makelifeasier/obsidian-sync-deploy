@@ -1,6 +1,6 @@
 # Obsidian 三端部署手册
 
-[English quick start](#english-quick-start)
+[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/obsidian-sync-deploy/discussions/1)
 
 [项目主页](https://makelifeasier.github.io/obsidian-sync-deploy/)
 
@@ -20,4 +20,4 @@ python scripts/compare_vaults.py source-vault target-vault
 
 Set up GSync with Google Drive on Windows, Android and iOS. Back up your vault first. Test with one note on each device before syncing the whole vault.
 
-[Setup guide (Chinese)](https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/sync.md) · [All projects](https://makelifeasier.github.io/)
+[Setup guide (Chinese)](https://github.com/makelifeasier/obsidian-sync-deploy/blob/main/references/sync.md) · [All projects](https://makelifeasier.github.io/) · [Leave a message](https://github.com/makelifeasier/obsidian-sync-deploy/discussions/1)
