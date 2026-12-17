@@ -1,6 +1,6 @@
 # Obsidian 三端部署手册
 
-[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/obsidian-sync-deploy/discussions/1)
+[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/obsidian-sync-deploy/discussions/1) · [mklfesr@outlook.com](mailto:mklfesr@outlook.com)
 
 [项目主页](https://makelifeasier.github.io/obsidian-sync-deploy/)
 
